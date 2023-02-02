@@ -2,13 +2,13 @@
 
 ### Responding to `json`
 
-In order for devise to know it can respond to `json` format, you need to instruct the controller layer. Usually you will add the following in `ApplicationController`:
+In order for devise to know it can respond to `json` format, you need to instruct the controller layer. Usually, you will add the following in `ApplicationController`:
 
 ```ruby
 respond_to :json
 ```
 
-If you are inheriting from `ActionController::API`, first you will need to take that functionality back:
+If you are inheriting from `ActionController::API`, first you will need to bring that functionality back:
 
 ```ruby
 include ActionController::MimeResponds
