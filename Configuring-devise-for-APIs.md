@@ -14,11 +14,11 @@ If you are inheriting from `ActionController::API`, first you will need to bring
 include ActionController::MimeResponds
 ```
 
-### Overwriting controllers
+### Overriding controllers
 
-Overwriting [devise controllers](https://github.com/plataformatec/devise/tree/master/app/controllers/devise) should be the last option to consider. However, if this is necessary, some devise actions `yield` the user in the crucial moment so that an overwriting can call `super` and just perform the needed action with it.
+Overriding [devise controllers](https://github.com/plataformatec/devise/tree/master/app/controllers/devise) should be the last option to consider. However, if this is necessary, some devise actions `yield` the user in the crucial moment so that an override can call `super` and just perform the needed action with it.
 
-For example, if you need to overwrite `SessionsController` just to assign the user as an instance variable for the view, it is enough to do:
+For example, if you need to override `SessionsController` just to assign the user as an instance variable for the view, it is enough to do:
 
 ```ruby
 class MyApplicationSessionsController < Devise::SessionsController
